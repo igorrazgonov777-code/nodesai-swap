@@ -1,0 +1,10 @@
+[project]
+name = "nodesai-swap"
+description = "Character swap in video for ComfyUI with MiniMax H3: SAM 3.1 mask, grey mannequin, masked re-render."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.comfy]
+DisplayName = "NodesAI Swap"
